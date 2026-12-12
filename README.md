@@ -3,6 +3,8 @@
 
 **[下载免费单月 Excel](https://github.com/JKY195330/simple-cashflow-template/raw/HEAD/monthly-cashflow-example.xlsx)** · [全年预算模板与服务说明](SERVICES.md) · [爱发电主页](https://afdian.com/a/simplecashflow)
 
+[查看 39 元单月整理服务](https://afdian.com/item/0d8e8692f60711f19d0152540083324c) · 请先私信确认范围、文件交接方式和交期，再下单。
+
 有一份流水想整理成月报？[填写整理需求表](https://github.com/JKY195330/simple-cashflow-template/issues/new?template=service-request.yml)。一个月、单币种、200 行以内的 Excel 或 CSV，整理费 39 元。交付可追溯明细、分类汇总和异常清单，含一次约定范围内修改。使用 AI 辅助并核验金额与公式。
 
 例如可以写“一个月约 150 行 CSV，互转排除，退款单列，希望月底前拿到月报”。**表单公开，仅描述需求，不要填联系方式、贴截图或上传真实流水。** 先确认范围和交期，再决定是否下单。自行记账可咨询 19.90 元全年预算模板。
